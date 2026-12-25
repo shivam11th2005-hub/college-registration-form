@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Registration Form</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 35px; max-width: 720px; }
+        label { display: inline-block; margin: 9px 0; }
+        input, select, button { margin: 5px 0; padding: 7px; }
+        .section { margin-bottom: 18px; }
+        #message { color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>College Registration Form</h1>
+    <p id="introText">Welcome to the college registration page.</p>
+
+    <form id="registrationForm">
+        <div class="section">
+            <label for="fullName">Full Name:</label><br>
+            <input type="text" id="fullName" name="fullName">
+        </div>
+
+        <div class="section">
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email">
+        </div>
+
+        <div class="section">
+            <p>Gender:</p>
+            <label><input type="radio" id="male" name="gender" value="Male"> Male</label>
+            <label><input type="radio" id="female" name="gender" value="Female"> Female</label>
+        </div>
+
+        <div class="section">
+            <p>Hobbies:</p>
+            <label><input type="checkbox" id="sports" name="hobby" value="Sports"> Sports</label>
+            <label><input type="checkbox" id="music" name="hobby" value="Music"> Music</label>
+        </div>
+
+        <div class="section">
+            <label for="course">Select Course:</label><br>
+            <select id="course" name="course">
+                <option value="">Choose a course</option>
+                <option value="BSc Computer Science">BSc Computer Science</option>
+                <option value="BCA">BCA</option>
+                <option value="BCom">BCom</option>
+            </select>
+        </div>
+
+        <div class="section">
+            <label><input type="checkbox" id="terms"> I accept the terms and conditions</label>
+        </div>
+
+        <button type="button" id="submitBtn"
+            onclick="document.getElementById('message').textContent='Registration submitted successfully!'">
+            Submit Registration
+        </button>
+    </form>
+
+    <p id="message"></p>
+
+    <p><a href="#course" id="courseLink">Go to Course Section</a></p>
+    <p><button type="button" id="newTabBtn"
+        onclick="window.open('/college-info', '_blank')">Open College Information</button></p>
+
+    <div style="height: 500px;"></div>
+    <h2 id="course">Course Information</h2>
+    <p>Choose the course that you want to study.</p>
+</body>
+</html>
